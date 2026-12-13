@@ -10,7 +10,7 @@ Draft, model and build — with tools you already know.
 
 **[CadCraft Studio](https://github.com/getcadcraft/studio)** is the center of CadCraft: all eight apps in one install, with one home screen to open them from, the same files and one license. It is not another app; it is the eight apps, together.
 
-**[Download CadCraft Studio 0.14](https://getcadcraft.com/download#studio)** for Windows, macOS, Linux and Android. Studio is the one desktop download; each app also runs in the browser. The Mac build is signed with our Developer ID and notarized by Apple, and it updates itself. The Windows installer is not code-signed yet, and the app stores are on hold until signing is validated. [What is new in 0.14](https://getcadcraft.com/news/cadcraft-0-14).
+**[Download CadCraft Studio 0.14.2](https://getcadcraft.com/download#studio)** for Windows, macOS, Linux and Android. Studio is the one desktop download; each app also runs in the browser. The Mac build is signed with our Developer ID and notarized by Apple, and it updates itself. The Windows installer is not code-signed yet, and the app stores are on hold until signing is validated. [What is new in 0.14](https://getcadcraft.com/news/cadcraft-0-14).
 
 - **One home screen.** Open any app, your recent drawings and the tutorials from one place.
 - **Work together, live.** Host a drawing from Studio and edit it with others on the same network (invite links over the internet open soon).
