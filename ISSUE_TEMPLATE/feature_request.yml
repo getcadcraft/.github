@@ -2,6 +2,13 @@ name: Feature request
 description: A command, tool or workflow you need
 labels: [enhancement]
 body:
+  - type: checkboxes
+    id: roadmap
+    attributes:
+      label: Before you submit
+      options:
+        - label: "I did a basic search of the [roadmap](https://getcadcraft.com/roadmap), and this is not already an active item or being deployed in the current build."
+          required: true
   - type: dropdown
     id: app
     attributes: {label: App, options: [CadCraft, BimCraft, ModelCraft, MarkupCraft, TakeoffCraft, CivilCraft, DetailCraft, PartCraft, CadCraft Studio, A new app]}
